@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Code Learning Website | TahaFarrukh-teach</title>
+
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ================= LOADING SCREEN ================= -->
+  <div id="loader">
+
+    <img src="logo.png" alt="Code Learning Logo">
+
+    <h1>
+      CODE <span>LEARNING</span>
+    </h1>
+
+    <p>Learn • Practice • Build</p>
+
+    <div class="loader-bar">
+      <div></div>
+    </div>
+
+  </div>
+
+
+  <!-- ================= TOP NAVIGATION ================= -->
+  <header class="topbar">
+
+    <button
+      class="menu-btn"
+      id="menuBtn"
+      aria-label="Open menu">
+      ☰
+    </button>
+
+
+    <!-- LOGO -->
+    <a class="brand" href="#home">
+
+      <img
+        src="logo.png"
+        alt="Code Learning Logo">
+
+      <div>
+
+        <strong>
+          CODE <span>LEARNING</span>
+        </strong>
+
+        <small>
+          Learn • Practice • Build
+        </small>
+
+      </div>
+
+    </a>
+
+
+    <!-- SEARCH -->
+    <div class="search-wrap">
+
+      <input
+        id="searchInput"
+        type="search"
+        placeholder="Search topics, lessons...">
+
+      <button id="searchBtn">
+        ⌕
+      </button>
+
+    </div>
+
+
+    <!-- STATS -->
+    <div class="stats">
+
+      <span>
+        🔥 <b id="xpTop">0</b> XP
+      </span>
+
+      <span>
+        🏆 <b id="badgeTop">0</b> Badges
+      </span>
+
+      <button
+        id="themeBtn"
+        class="theme-btn"
+        title="Toggle theme">
+        ☾
+      </button>
+
+    </div>
+
+  </header>
+
+
+  <!-- ================= SIDEBAR ================= -->
+  <aside class="sidebar" id="sidebar">
+
+    <nav>
+
+      <a class="active" href="#home">
+        🏠 <span>Home</span>
+      </a>
+
+      <a href="#languages">
+        ⌨️ <span>Choose Language</span>
+      </a>
+
+      <a href="#levels">
+        📊 <span>Learning Levels</span>
+      </a>
+
+      <a href="#challenges">
+        🧩 <span>Challenges</span>
+      </a>
+
+      <a href="#progress">
+        ◔ <span>Progress</span>
+      </a>
+
+      <a href="#howto">
+        ❔ <span>How to Use</span>
+      </a>
+
+      <a href="#about">
+        ⓘ <span>About</span>
+      </a>
+
+    </nav>
+
+
+    <div class="side-card">
+
+      <img
+        src="logo.png"
+        alt="Code Learning">
+
+      <b>
+        KEEP CODING<br>
+        KEEP GROWING
+      </b>
+
+    </div>
+
+  </aside>
+
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <main>
+
+
+    <!-- ================= HERO ================= -->
+    <section id="home" class="hero">
+
+      <div class="hero-text">
+
+        <p class="eyebrow">
+          WELCOME TO
+        </p>
+
+        <h1>
+          Code <span>Learning</span>
+        </h1>
+
+        <p class="hero-sub">
+          Your journey from beginner to coder starts here!
+        </p>
+
+
+        <div class="hero-buttons">
+
+          <a
+            href="#languages"
+            class="btn primary">
+            🚀 Start Learning
+          </a>
+
+          <a
+            href="#challenges"
+            class="btn secondary">
+            🏆 Try a Challenge
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- HERO LOGO -->
+      <div class="hero-logo">
+
+        <img
+          src="logo.png"
+          alt="Code Learning Logo">
+
+      </div>
+
+    </section>
+
+
+
+    <!-- ================= CHOOSE LANGUAGE ================= -->
+    <section id="languages" class="section">
+
+      <h2>
+        ⌨️ Choose Your Language
+      </h2>
+
+      <p class="section-intro">
+        Pick a language and start learning step by step.
+      </p>
+
+
+      <div class="language-grid">
+
+
+        <!-- PYTHON -->
+        <article class="language-card python">
+
+          <div class="lang-icon">
+            🐍
+          </div>
+
+          <h3>
+            Python
+          </h3>
+
+          <p>
+            Programming, data, automation and more.
+          </p>
+
+          <button
+            class="learn-btn"
+            data-lang="Python">
+            Start Learning →
+          </button>
+
+        </article>
+
+
+        <!-- HTML -->
+        <article class="language-card html">
+
+          <div class="lang-icon">
+            HTML
+          </div>
+
+          <h3>
+            HTML
+          </h3>
+
+          <p>
+            Build the structure of webpages.
+          </p>
+
+          <button
+            class="learn-btn"
+            data-lang="HTML">
+            Start Learning →
+          </button>
+
+        </article>
+
+
+        <!-- CSS -->
+        <article class="language-card css">
+
+          <div class="lang-icon">
+            CSS
+          </div>
+
+          <h3>
+            CSS
+          </h3>
+
+          <p>
+            Style and design beautiful websites.
+          </p>
+
+          <button
+            class="learn-btn"
+            data-lang="CSS">
+            Start Learning →
+          </button>
+
+        </article>
+
+
+        <!-- JAVASCRIPT -->
+        <article class="language-card js">
+
+          <div class="lang-icon">
+            JS
+          </div>
+
+          <h3>
+            JavaScript
+          </h3>
+
+          <p>
+            Add interactivity to your websites.
+          </p>
+
+          <button
+            class="learn-btn"
+            data-lang="JavaScript">
+            Start Learning →
+          </button>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- ================= LEARNING LEVELS ================= -->
+    <section
+      id="levels"
+      class="section levels">
+
+      <h2>
+        🎯 Learning Levels
+      </h2>
+
+
+      <div class="level-grid">
+
+
+        <!-- BASIC -->
+        <article class="level-card basic">
+
+          <span class="level-tag">
+            LEVEL 1
+          </span>
+
+          <h3>
+            🟢 Basic Level
+          </h3>
+
+          <p>
+            Start with the foundations and build confidence.
+          </p>
+
+
+          <ul>
+
+            <li>
+              Variables & Data Types
+            </li>
+
+            <li>
+              Lists & Tuples
+            </li>
+
+            <li>
+              Sets & Dictionaries
+            </li>
+
+            <li>
+              If / Else & Loops
+            </li>
+
+            <li>
+              Easy challenges
+            </li>
+
+          </ul>
+
+
+          <button
+            class="level-btn"
+            data-level="Basic">
+            Start Basic
+          </button>
+
+        </article>
+
+
+
+        <!-- INTERMEDIATE -->
+        <article class="level-card intermediate">
+
+          <span class="level-tag">
+            LEVEL 2
+          </span>
+
+          <h3>
+            🟡 Intermediate Level
+          </h3>
+
+          <p>
+            Go further with stronger coding skills.
+          </p>
+
+
+          <ul>
+
+            <li>
+              Functions & Modules
+            </li>
+
+            <li>
+              Nested Loops
+            </li>
+
+            <li>
+              Advanced Collections
+            </li>
+
+            <li>
+              Error Handling
+            </li>
+
+            <li>
+              Mini projects
+            </li>
+
+          </ul>
+
+
+          <button
+            class="level-btn"
+            data-level="Intermediate">
+            Start Intermediate
+          </button>
+
+        </article>
+
+
+
+        <!-- ADVANCED -->
+        <article class="level-card advanced">
+
+          <span class="level-tag">
+            LEVEL 3
+          </span>
+
+          <h3>
+            🔴 Advanced Level
+          </h3>
+
+          <p>
+            Challenge yourself with real-world projects.
+          </p>
+
+
+          <ul>
+
+            <li>
+              Object-Oriented Programming
+            </li>
+
+            <li>
+              APIs & Web Apps
+            </li>
+
+            <li>
+              Data Projects
+            </li>
+
+            <li>
+              Advanced JavaScript
+            </li>
+
+            <li>
+              Big projects
+            </li>
+
+          </ul>
+
+
+          <button
+            class="level-btn"
+            data-level="Advanced">
+            Explore Advanced
+          </button>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- ================= FEATURES ================= -->
+    <section class="section features">
+
+
+      <div class="feature">
+
+        <span>
+          💻
+        </span>
+
+        <div>
+
+          <h3>
+            Interactive Examples
+          </h3>
+
+          <p>
+            Read code and experiment with examples.
+          </p>
+
+        </div>
+
+      </div>
+
+
+
+      <div class="feature">
+
+        <span>
+          🧩
+        </span>
+
+        <div>
+
+          <h3>
+            Mini Challenges
+          </h3>
+
+          <p>
+            Solve fun tasks and earn XP.
+          </p>
+
+        </div>
+
+      </div>
+
+
+
+      <div class="feature">
+
+        <span>
+          📈
+        </span>
+
+        <div>
+
+          <h3>
+            Progress Tracker
+          </h3>
+
+          <p>
+            Track your learning journey.
+          </p>
+
+        </div>
+
+      </div>
+
+
+
+      <div class="feature">
+
+        <span>
+          🏆
+        </span>
+
+        <div>
+
+          <h3>
+            Achievements
+          </h3>
+
+          <p>
+            Earn badges as you learn.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- ================= CHALLENGES ================= -->
+    <section
+      id="challenges"
+      class="section">
+
+      <h2>
+        🧩 Mini Coding Challenges
+      </h2>
+
+      <p class="section-intro">
+        Complete challenges to earn XP.
+        Your progress is saved in this browser.
+      </p>
+
+
+      <div
+        id="challengeList"
+        class="challenge-grid">
+      </div>
+
+    </section>
+
+
+
+    <!-- ================= PROGRESS ================= -->
+    <section
+      id="progress"
+      class="section progress-section">
+
+      <h2>
+        📊 Your Progress
+      </h2>
+
+
+      <div class="progress-box">
+
+        <div class="progress-head">
+
+          <strong>
+            Overall Progress
+          </strong>
+
+          <span id="progressText">
+            0%
+          </span>
+
+        </div>
+
+
+        <div class="progress-track">
+
+          <div id="progressBar"></div>
+
+        </div>
+
+
+        <div class="progress-stats">
+
+
+          <div>
+
+            <b id="completedCount">
+              0
+            </b>
+
+            <small>
+              Challenges Completed
+            </small>
+
+          </div>
+
+
+          <div>
+
+            <b id="xpCount">
+              0
+            </b>
+
+            <small>
+              XP Earned
+            </small>
+
+          </div>
+
+
+          <div>
+
+            <b id="badgeCount">
+              0
+            </b>
+
+            <small>
+              Badges
+            </small>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <div
+        id="languageProgress"
+        class="language-progress">
+      </div>
+
+    </section>
+
+
+
+    <!-- ================= HOW TO USE ================= -->
+    <section
+      id="howto"
+      class="section info-section">
+
+      <h2>
+        ❔ How to Use
+      </h2>
+
+
+      <div class="steps">
+
+
+        <div>
+
+          <b>
+            1
+          </b>
+
+          <h3>
+            Choose a language
+          </h3>
+
+          <p>
+            Pick Python, HTML, CSS or JavaScript.
+          </p>
+
+        </div>
+
+
+        <div>
+
+          <b>
+            2
+          </b>
+
+          <h3>
+            Select a level
+          </h3>
+
+          <p>
+            Start with Basic and move up when ready.
+          </p>
+
+        </div>
+
+
+        <div>
+
+          <b>
+            3
+          </b>
+
+          <h3>
+            Practice
+          </h3>
+
+          <p>
+            Try examples and complete mini challenges.
+          </p>
+
+        </div>
+
+
+        <div>
+
+          <b>
+            4
+          </b>
+
+          <h3>
+            Track progress
+          </h3>
+
+          <p>
+            Earn XP and badges as you learn.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- ================= ABOUT ================= -->
+    <section
+      id="about"
+      class="section about">
+
+      <h2>
+        ⓘ About
+      </h2>
+
+      <p>
+        Code Learning Website is a beginner-friendly
+        place to learn programming through simple
+        explanations, practice tasks, coding challenges
+        and progress tracking.
+      </p>
+
+
+      <div class="tip">
+
+        <strong>
+          💡 Tip:
+        </strong>
+
+        Don't worry about mistakes.
+        Coding is learned by trying, testing and improving.
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+
+
+    <div class="footer-brand">
+
+      <img
+        src="logo.png"
+        alt="Code Learning Logo">
+
+      <div>
+
+        <h3>
+          Code Learning Website
+        </h3>
+
+        <p>
+          Learn • Practice • Build
+        </p>
+
+        <p>
+          Made by
+          <strong>
+            TahaFarrukh-teach
+          </strong>
+        </p>
+
+      </div>
+
+    </div>
+
+
+
+    <div>
+
+      <h4>
+        About
+      </h4>
+
+      <a href="#about">
+        About this website
+      </a>
+
+      <a href="#about">
+        Our mission
+      </a>
+
+    </div>
+
+
+
+    <div>
+
+      <h4>
+        How to Use
+      </h4>
+
+      <a href="#howto">
+        Getting started
+      </a>
+
+      <a href="#challenges">
+        Practice
+      </a>
+
+    </div>
+
+
+
+    <div>
+
+      <h4>
+        Explore
+      </h4>
+
+      <a href="#languages">
+        Languages
+      </a>
+
+      <a href="#levels">
+        Levels
+      </a>
+
+    </div>
+
+
+
+    <button
+      id="backTop"
+      class="back-top">
+      ↑ Back to Top
+    </button>
+
+
+    <div class="copyright">
+
+      © 2026 Code Learning Website.
+      All rights reserved.
+
+      • Made by TahaFarrukh-teach
+
+    </div>
+
+  </footer>
+
+
+
+  <!-- ================= MODAL ================= -->
+  <div
+    id="modal"
+    class="modal hidden">
+
+    <div class="modal-card">
+
+      <button
+        id="closeModal"
+        class="close">
+        ×
+      </button>
+
+
+      <h2 id="modalTitle">
+        Let's Learn!
+      </h2>
+
+
+      <p id="modalText">
+      </p>
+
+
+      <pre id="modalCode">
+      </pre>
+
+
+      <button
+        id="modalAction"
+        class="btn primary">
+        Mark as Started +10 XP
+      </button>
+
+    </div>
+
+  </div>
+
+
+
+  <!-- ================= TOAST MESSAGE ================= -->
+  <div id="toast"></div>
+
+
+
+  <!-- ================= JAVASCRIPT ================= -->
+  <script src="script.js"></script>
+
+</body>
+</html>
